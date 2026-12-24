@@ -19,8 +19,8 @@
 <link rel="icon" href="./icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
-  <script type="module" crossorigin src="./assets/index-Be18NM5Q.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CBpSAqnN.css">
+  <script type="module" crossorigin src="./assets/index-DK2PeH3q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-1Gc8Hwvf.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -46,7 +46,7 @@
     <div class="presenta">
       <h1>Software hecho a la medida de tu negocio</h1>
       <div class="presenta-lado">
-        <p>Soy Joseph Alexander Díaz Ucán, desarrollador full stack. Hago sistemas de escritorio, web y móvil.</p>
+        <p>Soy desarrollador full stack. Hago sistemas de escritorio, web y móvil.</p>
         <div class="acciones">
           <a class="boton" data-wa href="https://wa.me/529994969520">Escríbeme por WhatsApp</a>
           <button class="boton-llano" type="button" id="giro" hidden>Mover con el teléfono</button>
@@ -63,12 +63,22 @@
   <div class="encabeza">
     <h2 id="t-formas" data-palabras>El mismo sistema, donde lo necesites</h2>
     <div class="pruebalo">
-      <p>Esta ventana funciona. Pruébala:</p>
+      <p>Busca tu negocio en la calle. Cada local abre un sistema que funciona de verdad:</p>
       <ul>
+        <li data-reto="giro"><i aria-hidden="true"></i>Elige un local</li>
+        <li data-reto="accion"><i aria-hidden="true"></i>Cobra una mesa</li>
         <li data-reto="borde"><i aria-hidden="true"></i>Arrastra el borde azul</li>
-        <li data-reto="pedido"><i aria-hidden="true"></i>Marca un pedido como listo</li>
       </ul>
     </div>
+  </div>
+  <div class="calle">
+    <div class="calle-mandos">
+      <label class="buscador" for="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="busca" type="search" autocomplete="off" placeholder="¿Qué negocio tienes?" aria-label="Busca tu negocio"></label>
+      <div class="grupos" aria-label="Tipos de negocio"></div>
+      <div class="calle-flechas"><button type="button" class="calle-atras" aria-label="Ver locales anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="calle-sigue" aria-label="Ver más locales"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="calle-via" role="radiogroup" aria-label="Elige un negocio"></div>
+    <p class="calle-nada" hidden>Ese no está en la calle, pero también se puede hacer. <a target="_blank" rel="noopener" href="https://wa.me/529994969520">Cuéntame de tu negocio</a></p>
   </div>
   <div class="mandos" role="radiogroup" aria-label="Tipo de aplicación">
     <button type="button" role="radio" data-modo="escritorio">Escritorio</button>
@@ -79,15 +89,15 @@
     <div class="ventana" data-modo="escritorio">
       <div class="marco">
         <div class="barra" aria-hidden="true">
-          <span class="b-esc">Pedidos</span>
-          <span class="b-web">tunegocio.com/pedidos</span>
+          <span class="b-esc"></span>
+          <span class="b-web">tunegocio.com</span>
           <span class="b-mov"></span>
         </div>
         <div class="app">
-          <ul class="a-menu" data-f aria-hidden="true"><li class="aqui">Pedidos</li><li>Clientes</li><li>Inventario</li><li>Reportes</li></ul>
-          <div class="a-titulo" data-f><b>Pedidos de hoy</b><span id="resumen" aria-live="polite"></span></div>
-          <div class="a-dato" data-f><span>Por entregar</span><b id="d-faltan"></b></div>
-          <div class="a-dato" data-f><span>Entregado</span><b id="d-total"></b></div>
+          <ul class="a-menu" data-f aria-hidden="true"></ul>
+          <div class="a-titulo" data-f><b></b><span id="resumen" aria-live="polite"></span></div>
+          <div class="a-dato" data-f><span></span><b></b></div>
+          <div class="a-dato" data-f><span></span><b></b></div>
           <div class="a-lista" data-f></div>
           <div class="a-detalle" data-f></div>
         </div>
@@ -95,6 +105,7 @@
       <div class="asa" role="slider" tabindex="0" aria-label="Ancho de la ventana" aria-valuemin="0" aria-valuemax="2"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
     </div>
   </div>
+  <p class="formas-pie"><a class="boton" id="quiero" target="_blank" rel="noopener" href="https://wa.me/529994969520">Quiero algo así</a></p>
 </section>
 
 <section class="dumo" id="proyectos" aria-labelledby="t-dumo">
@@ -233,6 +244,10 @@
   </div>
 </section>
 </main>
+
+<div class="compania"><div class="luz-toh" aria-hidden="true"><i class="halo"></i></div><div class="cielo" aria-hidden="true"><canvas></canvas></div>
+  <div class="compania-mandos"><button type="button" id="ver-toh" aria-pressed="true" aria-label="Mostrar el toh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20M20 7l2 .5-2 .5M10 18v3M14 17.75V21M7 18a6 6 0 0 0 3.84-10.61"/></svg></button><button type="button" id="son" aria-pressed="false" aria-label="Sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6A1.4 1.4 0 0 1 5.4 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5Z"/><path class="ondas" d="M16 9a5 5 0 0 1 0 6M19.4 18.4a9 9 0 0 0 0-12.8"/><path class="mudo" d="M22 9l-6 6M16 9l6 6"/></svg></button></div>
+</div>
 
 <footer>
   <span>Joseph Alexander Díaz Ucán</span>
