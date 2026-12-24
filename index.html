@@ -19,8 +19,8 @@
 <link rel="icon" href="./icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anima')</script>
-  <script type="module" crossorigin src="./assets/index-DSyG5i0p.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CaN8W9Kr.css">
+  <script type="module" crossorigin src="./assets/index-Be18NM5Q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CBpSAqnN.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -30,6 +30,7 @@
   <nav aria-label="Principal">
     <a href="#proyectos">Proyectos</a>
     <a href="#proceso">Proceso</a>
+    <a href="#experiencia" class="solo-ancho">Experiencia</a>
     <a href="#contacto">Contacto</a>
   </nav>
 </header>
@@ -60,8 +61,14 @@
 
 <section class="formas claro" id="formas" aria-labelledby="t-formas">
   <div class="encabeza">
-    <h2 id="t-formas">El mismo sistema, donde lo necesites</h2>
-    <p>Arrastra el borde de la ventana y mira cómo se acomoda. También puedes marcar pedidos como listos.</p>
+    <h2 id="t-formas" data-palabras>El mismo sistema, donde lo necesites</h2>
+    <div class="pruebalo">
+      <p>Esta ventana funciona. Pruébala:</p>
+      <ul>
+        <li data-reto="borde"><i aria-hidden="true"></i>Arrastra el borde azul</li>
+        <li data-reto="pedido"><i aria-hidden="true"></i>Marca un pedido como listo</li>
+      </ul>
+    </div>
   </div>
   <div class="mandos" role="radiogroup" aria-label="Tipo de aplicación">
     <button type="button" role="radio" data-modo="escritorio">Escritorio</button>
@@ -85,10 +92,9 @@
           <div class="a-detalle" data-f></div>
         </div>
       </div>
-      <div class="asa" role="slider" tabindex="0" aria-label="Ancho de la ventana" aria-valuemin="0" aria-valuemax="2"><i></i></div>
+      <div class="asa" role="slider" tabindex="0" aria-label="Ancho de la ventana" aria-valuemin="0" aria-valuemax="2"><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div>
     </div>
   </div>
-  <p class="nota">Es un ejemplo con datos inventados, hecho para esta página.</p>
 </section>
 
 <section class="dumo" id="proyectos" aria-labelledby="t-dumo">
@@ -98,8 +104,8 @@
   </div>
   <div class="tajo-marco"><div class="visor tajo">
     <div class="visor-plano">
-      <img class="v-panel" src="./img/dumo-panel.webp" width="2016" height="1041" loading="lazy" alt="Panel de DUMO con el estado de la flotilla, los ingresos de la semana y la ocupación de los autos">
-      <img class="v-acceso" src="./img/dumo-acceso.webp" width="1344" height="678" loading="lazy" alt="Pantalla de acceso de DUMO con el fondo de un taller mecánico">
+      <img class="v-panel" src="./img/dumo-panel.webp" width="2016" height="1041" loading="lazy" decoding="async" alt="Panel de DUMO con el estado de la flotilla, los ingresos de la semana y la ocupación de los autos">
+      <img class="v-acceso" src="./img/dumo-acceso.webp" width="1344" height="678" loading="lazy" decoding="async" alt="Pantalla de acceso de DUMO con el fondo de un taller mecánico">
     </div>
   </div></div>
   <div class="mandos oscuro" role="radiogroup" aria-label="Parte del sistema">
@@ -117,15 +123,27 @@
       <p>También tiene GPS, fotos y validaciones, y se puede entrar con la huella.</p>
     </div>
     <div class="telefonos">
-      <div class="tel tel-acceso"><img src="./img/dumo-movil-acceso.webp" width="756" height="1344" loading="lazy" alt="Pantalla de acceso de la app DUMO, con contraseña o huella"></div>
-      <img class="tel tel-inicio" src="./img/dumo-movil.webp" width="660" height="1284" loading="lazy" alt="Inicio de la app DUMO con el resumen de la flota y accesos a vehículos, conductores, socios y fallas">
+      <div class="tel tel-acceso"><img src="./img/dumo-movil-acceso.webp" width="756" height="1344" loading="lazy" decoding="async" alt="Pantalla de acceso de la app DUMO, con contraseña o huella"></div>
+      <img class="tel tel-inicio" src="./img/dumo-movil.webp" width="660" height="1284" loading="lazy" decoding="async" alt="Inicio de la app DUMO con el resumen de la flota y accesos a vehículos, conductores, socios y fallas">
+    </div>
+  </div>
+  <div class="rastreo">
+    <div class="mapa" data-estado="dentro">
+      <svg viewBox="60 60 1080 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <p class="aviso" aria-hidden="true">En su zona</p>
+    </div>
+    <div class="rastreo-texto">
+      <h3>Cada auto avisa dónde está</h3>
+      <p>Diseñé y programé el rastreo GPS. Un aparato Teltonika en el auto manda su ubicación a un servidor propio, y el sistema la muestra en un mapa en tiempo real.</p>
+      <p>También avisa si el auto entra o sale de su zona, si va a exceso de velocidad o si alguien manipula el aparato.</p>
+      <p class="hecho">DUMO está hecho con Angular, TypeScript y Supabase. El servidor del GPS usa Node.js sobre Linux.</p>
     </div>
   </div>
 </section>
 
 <section class="sub" aria-labelledby="t-sub">
   <div class="hondo">
-    <img src="./img/sublegados.webp" width="756" height="1344" loading="lazy" alt="Aplicación SubLegados Tours en un teléfono: panel de un guía con sus reseñas, visitas y reservas">
+    <img src="./img/sublegados.webp" width="756" height="1344" loading="lazy" decoding="async" alt="Aplicación SubLegados Tours en un teléfono: panel de un guía con sus reseñas, visitas y reservas">
     <canvas aria-hidden="true"></canvas>
   </div>
   <div class="sub-texto">
@@ -139,8 +157,8 @@
 <section class="mas" aria-labelledby="t-mas">
   <h2 id="t-mas">Otros sistemas que he construido</h2>
   <div class="tajadas" role="tablist" aria-label="Otros sistemas">
-    <button type="button" role="tab" id="p-hel" aria-controls="ficha" data-p="heladeria"><img src="./img/heladeria.webp" alt="" loading="lazy" width="1956" height="867"><span>Heladería Libertad</span></button>
-    <button type="button" role="tab" id="p-aet" aria-controls="ficha" data-p="aether"><img src="./img/aether.webp" alt="" loading="lazy" width="1956" height="867"><span>Aether Gym</span></button>
+    <button type="button" role="tab" id="p-hel" aria-controls="ficha" data-p="heladeria"><img src="./img/heladeria.webp" alt="" loading="lazy" decoding="async" width="1956" height="867"><span>Heladería Libertad</span></button>
+    <button type="button" role="tab" id="p-aet" aria-controls="ficha" data-p="aether"><img src="./img/aether.webp" alt="" loading="lazy" decoding="async" width="1956" height="867"><span>Aether Gym</span></button>
   </div>
   <div class="ficha" id="ficha" role="tabpanel" tabindex="0"></div>
 </section>
@@ -158,15 +176,38 @@
   </div>
 </section>
 
+<section class="experiencia claro" id="experiencia" aria-labelledby="t-exp">
+  <h2 id="t-exp" data-palabras>Dónde he trabajado</h2>
+  <ol>
+    <li>
+      <p class="cuando">Septiembre de 2026 a la fecha</p>
+      <div><h3>DUMO Taller Mecánico</h3><p class="puesto">Desarrollador full stack</p></div>
+      <p>Desarrollo la plataforma que controla la flotilla, los contratos y el taller. Cada vehículo lleva su propia cuenta, con cortes semanales y estados de cuenta en PDF. También construí el rastreo GPS.</p>
+    </li>
+    <li>
+      <p class="cuando">Mayo a agosto de 2026</p>
+      <div><h3>GAMASIS</h3><p class="puesto">Desarrollo frontend y backend, estadía de 600 horas</p></div>
+      <p>Trabajé en un sistema de escritorio que identifica personas por huella, iris y rostro. Conecté los lectores con el programa y logré que la pantalla siguiera respondiendo aunque un aparato fallara.</p>
+    </li>
+    <li>
+      <p class="cuando">2021 a la fecha</p>
+      <div><h3>Soporte técnico</h3><p class="puesto">Por mi cuenta, en Timucuy</p></div>
+      <p>Reparo y doy mantenimiento a laptops de clientes particulares, y les explico cada falla con claridad.</p>
+    </li>
+  </ol>
+</section>
+
 <section class="oficio" aria-labelledby="t-oficio">
-  <h2 id="t-oficio">Con qué trabajo</h2>
+  <h2 id="t-oficio" data-palabras>Con qué trabajo</h2>
   <div class="grabado">
-    <p><span class="rubro">Aplicaciones</span> Flutter, React, Angular, Next.js</p>
-    <p><span class="rubro">Servidor</span> Node.js, Express, .NET, Laravel, FastAPI</p>
-    <p><span class="rubro">Datos</span> PostgreSQL, MySQL, MongoDB, Supabase, Firebase, SQLite</p>
-    <p><span class="rubro">Lenguajes</span> TypeScript, JavaScript, Dart, C#, Python, Java, PHP</p>
+    <p><span class="rubro">Aplicaciones</span> Flutter, React, Angular, Next.js, Windows Forms</p>
+    <p><span class="rubro">Servidor</span> Node.js, Express, .NET, Laravel, FastAPI, WebSocket</p>
+    <p><span class="rubro">Datos</span> PostgreSQL, SQL Server, MySQL, MongoDB, Supabase, Firebase, SQLite</p>
+    <p><span class="rubro">Lenguajes</span> TypeScript, JavaScript, C#, Dart, Python, SQL, Java, PHP, C++</p>
+    <p><span class="rubro">Infraestructura</span> Linux, DigitalOcean, Vercel, Azure, Git</p>
+    <p><span class="rubro">Aparatos</span> GPS Teltonika, lectores de huella, iris y rostro</p>
   </div>
-  <p class="formacion">Mi formación es en Desarrollo de Software, en la Universidad Tecnológica Metropolitana de Mérida. Trabajo desde Timucuy, Yucatán.</p>
+  <p class="formacion">Soy Técnico Superior Universitario en Desarrollo de Software Multiplataforma por la Universidad Tecnológica Metropolitana de Mérida. Trabajo desde Timucuy, Yucatán, y hablo español y maya.</p>
 </section>
 
 <section class="contacto claro" id="contacto" aria-labelledby="t-contacto">
@@ -195,7 +236,7 @@
 
 <footer>
   <span>Joseph Alexander Díaz Ucán</span>
-  <nav aria-label="Redes"><a href="https://github.com/alexanderdiaz109" rel="me noopener" target="_blank">GitHub</a><a href="https://www.linkedin.com/in/diaz-ucan-alexander-25b640380/" rel="me noopener" target="_blank">LinkedIn</a></nav>
+  <span>Timucuy, Yucatán</span>
 </footer>
 </body>
 </html>
